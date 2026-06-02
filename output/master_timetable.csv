@@ -1,0 +1,78 @@
+Day,Time,Subject,SubjectCode,Room,Floor,Building,Teacher,Group,Type,Duration
+Mon,09:00,OS Lab,CS381,A-4-LAB2,4,Block A,Prof. A. Gupta,CSE3A-OSLab-B1,Lab,2
+Mon,10:00,Data Structures,CS304,A-2-102,2,Block A,Prof. P. Verma,CSE3B-DSA,Lecture,1
+Mon,11:00,OS Lab,CS381,A-4-LAB1,4,Block A,Prof. A. Gupta,CSE3A-OSLab-B2,Lab,2
+Mon,11:00,DBMS Lab,CS382,A-4-LAB2,4,Block A,Prof. S. Mehta,CSE3A-DBLab-B1,Lab,2
+Mon,12:00,Computer Organisation,CS303,A-2-102,2,Block A,Prof. K. Singh,CSE3B-COA,Lecture,1
+Mon,14:00,Data Structures,CS304,A-3-101,3,Block A,Prof. P. Verma,CSE3A-DSA,Lecture,1
+Mon,14:00,Signals & Systems,EC301,A-2-102,2,Block A,Prof. T. Das,ECE3A-Signals,Lecture,1
+Mon,14:00,OS Lab,CS381,A-4-LAB1,4,Block A,Prof. A. Gupta,CSE3B-OSLab-B2,Lab,2
+Mon,15:00,Management Principles,MB101,B-1-102,1,Block B,Prof. A. Joshi,MBA1A-MgmtPrinciples,Lecture,1
+Mon,15:00,Signals & Systems,EC301,A-2-102,2,Block A,Prof. T. Das,ECE3A-Signals,Lecture,1
+Mon,16:00,Operating Systems,CS301,A-3-101,3,Block A,Prof. A. Gupta,CSE3A-OS,Lecture,1
+Tue,09:00,OS Lab,CS381,A-4-LAB2,4,Block A,Prof. A. Gupta,CSE3A-OSLab-B1,Lab,2
+Tue,09:00,DBMS Lab,CS382,A-5-LAB4,5,Block A,Prof. S. Mehta,CSE3A-DBLab-B2,Lab,2
+Tue,09:00,Electronics Lab,EC381,C-2-LAB2,2,Block C,Dr. R. Nair,ECE3A-ELab-B1,Lab,2
+Tue,10:00,Mathematics III,MA301,A-2-102,2,Block A,Prof. R. Sharma,CSE3B-Maths,Lecture,1
+Tue,11:00,OS Lab,CS381,A-4-LAB1,4,Block A,Prof. A. Gupta,CSE3A-OSLab-B2,Lab,2
+Tue,11:00,DBMS Lab,CS382,A-4-LAB2,4,Block A,Prof. S. Mehta,CSE3A-DBLab-B1,Lab,2
+Tue,11:00,Mathematics III,MA301,A-2-102,2,Block A,Prof. R. Sharma,CSE3B-Maths,Lecture,1
+Tue,11:00,Digital Electronics,EC302,C-3-HALL,3,Block C,Prof. T. Das,ECE3A-DigiElec,Lecture,1
+Tue,12:00,Mathematics III,MA301,A-2-102,2,Block A,Prof. R. Sharma,CSE3B-Maths,Lecture,1
+Tue,14:00,OS Lab,CS381,A-4-LAB2,4,Block A,Prof. A. Gupta,CSE3B-OSLab-B2,Lab,2
+Tue,14:00,Data Structures,CS304,A-2-102,2,Block A,Prof. P. Verma,CSE3A-DSA,Lecture,1
+Tue,14:00,DBMS Lab,CS382,A-4-LAB1,4,Block A,Prof. S. Mehta,CSE3B-DBLab-B1,Lab,2
+Tue,14:00,Signals & Systems,EC301,C-3-HALL,3,Block C,Prof. T. Das,ECE3A-Signals,Lecture,1
+Tue,15:00,Computer Organisation,CS303,A-2-102,2,Block A,Prof. K. Singh,CSE3A-COA,Lecture,1
+Tue,15:00,Business Analytics,MB102,B-1-102,1,Block B,Prof. A. Joshi,MBA1A-BizAnalytics,Lecture,1
+Tue,16:00,Database Management,CS302,A-3-101,3,Block A,Prof. S. Mehta,CSE3B-DBMS,Lecture,1
+Wed,09:00,Cyber Security,CS402E,A-2-102,2,Block A,Dr. V. Iyer,CSE3A-CySec-Elective,Lecture,1
+Wed,09:00,DBMS Lab,CS382,A-4-LAB1,4,Block A,Prof. S. Mehta,CSE3B-DBLab-B2,Lab,2
+Wed,10:00,Mathematics III,MA301,A-2-101,2,Block A,Prof. R. Sharma,CSE3A-Maths,Lecture,1
+Wed,11:00,Operating Systems,CS301,A-2-102,2,Block A,Prof. A. Gupta,CSE3A-OS,Lecture,1
+Wed,11:00,Data Structures,CS304,A-3-101,3,Block A,Prof. P. Verma,CSE3B-DSA,Lecture,1
+Wed,12:00,Data Structures,CS304,A-3-101,3,Block A,Prof. P. Verma,CSE3B-DSA,Lecture,1
+Wed,12:00,Database Management,CS302,A-2-102,2,Block A,Prof. S. Mehta,CSE3A-DBMS,Lecture,1
+Wed,12:00,Digital Electronics,EC302,A-1-103,1,Block A,Prof. T. Das,ECE3A-DigiElec,Lecture,1
+Wed,14:00,Database Management,CS302,A-3-101,3,Block A,Prof. S. Mehta,CSE3B-DBMS,Lecture,1
+Wed,14:00,Operating Systems,CS301,A-2-102,2,Block A,Prof. A. Gupta,CSE3A-OS,Lecture,1
+Wed,15:00,Business Analytics,MB102,A-1-101,1,Block A,Prof. A. Joshi,MBA1A-BizAnalytics,Lecture,1
+Wed,15:00,DBMS Lab,CS382,A-4-LAB2,4,Block A,Prof. S. Mehta,CSE3B-DBLab-B1,Lab,2
+Wed,15:00,Mathematics III,MA301,A-2-101,2,Block A,Prof. R. Sharma,CSE3A-Maths,Lecture,1
+Wed,15:00,Digital Electronics,EC302,A-1-103,1,Block A,Prof. T. Das,ECE3A-DigiElec,Lecture,1
+Wed,16:00,Computer Organisation,CS303,A-2-101,2,Block A,Prof. K. Singh,CSE3A-COA,Lecture,1
+Thu,09:00,Data Structures,CS304,A-1-103,1,Block A,Prof. P. Verma,CSE3A-DSA,Lecture,1
+Thu,10:00,Business Case Seminar,MB181,A-1-101,1,Block A,Prof. A. Joshi,MBA1A-CaseSeminar,Seminar,1
+Thu,10:00,Mathematics III,MA301,A-1-103,1,Block A,Prof. R. Sharma,CSE3A-Maths,Lecture,1
+Thu,11:00,Database Management,CS302,A-1-103,1,Block A,Prof. S. Mehta,CSE3A-DBMS,Lecture,1
+Thu,11:00,Electronics Lab,EC381,A-5-LAB3,5,Block A,Dr. R. Nair,ECE3A-ELab-B2,Lab,2
+Thu,12:00,Data Structures,CS304,A-2-102,2,Block A,Prof. P. Verma,CSE3B-DSA,Lecture,1
+Thu,14:00,Cyber Security,CS402E,A-1-102,1,Block A,Dr. V. Iyer,CSE3A-CySec-Elective,Lecture,1
+Thu,14:00,Robotics,CS403E,A-2-102,2,Block A,Dr. M. Kumar,CSE3A-Robotics-Elective,Lecture,1
+Thu,15:00,Robotics,CS403E,A-2-101,2,Block A,Dr. M. Kumar,CSE3A-Robotics-Elective,Lecture,1
+Thu,15:00,Cyber Security,CS402E,A-2-102,2,Block A,Dr. V. Iyer,CSE3A-CySec-Elective,Lecture,1
+Thu,16:00,Operating Systems,CS301,A-2-102,2,Block A,Prof. A. Gupta,CSE3B-OS,Lecture,1
+Fri,09:00,Operating Systems,CS301,A-2-101,2,Block A,Prof. A. Gupta,CSE3B-OS,Lecture,1
+Fri,09:00,Database Management,CS302,A-1-103,1,Block A,Prof. S. Mehta,CSE3A-DBMS,Lecture,1
+Fri,10:00,Computer Organisation,CS303,A-1-103,1,Block A,Prof. K. Singh,CSE3A-COA,Lecture,1
+Fri,10:00,Management Principles,MB101,B-1-101,1,Block B,Prof. A. Joshi,MBA1A-MgmtPrinciples,Lecture,1
+Fri,10:00,Mathematics III,MA301,A-2-101,2,Block A,Prof. R. Sharma,CSE3B-Maths,Lecture,1
+Fri,11:00,DBMS Lab,CS382,A-4-LAB1,4,Block A,Prof. S. Mehta,CSE3B-DBLab-B2,Lab,2
+Fri,11:00,Artificial Intelligence,CS401E,A-1-103,1,Block A,Prof. N. Rao,CSE3A-AI-Elective,Lecture,1
+Fri,11:00,Electronics Lab,EC381,A-4-LAB2,4,Block A,Dr. R. Nair,ECE3A-ELab-B1,Lab,2
+Fri,12:00,Data Structures,CS304,A-1-103,1,Block A,Prof. P. Verma,CSE3A-DSA,Lecture,1
+Fri,14:00,Artificial Intelligence,CS401E,A-1-103,1,Block A,Prof. N. Rao,CSE3A-AI-Elective,Lecture,1
+Fri,14:00,Computer Organisation,CS303,A-2-101,2,Block A,Prof. K. Singh,CSE3B-COA,Lecture,1
+Fri,15:00,Robotics,CS403E,A-1-103,1,Block A,Dr. M. Kumar,CSE3A-Robotics-Elective,Lecture,1
+Fri,15:00,Electronics Lab,EC381,A-4-LAB1,4,Block A,Dr. R. Nair,ECE3A-ELab-B2,Lab,2
+Fri,15:00,Operating Systems,CS301,A-2-101,2,Block A,Prof. A. Gupta,CSE3B-OS,Lecture,1
+Fri,16:00,Mathematics III,MA301,A-1-103,1,Block A,Prof. R. Sharma,CSE3A-Maths,Lecture,1
+Sat,09:00,OS Lab,CS381,A-4-LAB1,4,Block A,Prof. A. Gupta,CSE3B-OSLab-B1,Lab,2
+Sat,10:00,Management Principles,MB101,A-1-102,1,Block A,Prof. A. Joshi,MBA1A-MgmtPrinciples,Lecture,1
+Sat,11:00,Signals & Systems,EC301,A-3-101,3,Block A,Prof. T. Das,ECE3A-Signals,Lecture,1
+Sat,11:00,Artificial Intelligence,CS401E,A-2-101,2,Block A,Prof. N. Rao,CSE3A-AI-Elective,Lecture,1
+Sat,11:00,OS Lab,CS381,A-4-LAB1,4,Block A,Prof. A. Gupta,CSE3B-OSLab-B1,Lab,2
+Sat,12:00,Business Analytics,MB102,A-1-102,1,Block A,Prof. A. Joshi,MBA1A-BizAnalytics,Lecture,1
+Sat,14:00,Database Management,CS302,A-2-102,2,Block A,Prof. S. Mehta,CSE3B-DBMS,Lecture,1
+Sat,15:00,DBMS Lab,CS382,A-4-LAB1,4,Block A,Prof. S. Mehta,CSE3A-DBLab-B2,Lab,2
+Sat,16:00,Computer Organisation,CS303,A-2-102,2,Block A,Prof. K. Singh,CSE3B-COA,Lecture,1

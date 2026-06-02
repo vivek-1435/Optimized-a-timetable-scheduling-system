@@ -1,0 +1,16 @@
+# Compiled binaries and build outputs
+timetable
+timetable_output.txt
+
+# Object files
+*.o
+*.obj
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

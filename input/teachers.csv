@@ -1,0 +1,12 @@
+id,name,subjectIds,preferredBuilding,unavailableSlots
+1,Prof. R. Sharma,1,1,
+2,Prof. A. Gupta,"2,6",1,
+3,Prof. S. Mehta,"3,7",1,
+4,Prof. K. Singh,4,1,
+5,Prof. P. Verma,5,1,
+6,Prof. N. Rao,8,1,
+7,Dr. V. Iyer,9,1,
+8,Dr. M. Kumar,10,1,MON-0
+9,Prof. T. Das,"11,12",1,
+10,Dr. R. Nair,13,1,
+11,Prof. A. Joshi,"14,15,16",2,

@@ -1,0 +1,78 @@
+Teacher,Day,Time,Subject,Room,Group,Duration
+Prof. R. Sharma,Tue,10:00,Mathematics III,A-2-102,CSE3B-Maths,1
+Prof. R. Sharma,Tue,11:00,Mathematics III,A-2-102,CSE3B-Maths,1
+Prof. R. Sharma,Tue,12:00,Mathematics III,A-2-102,CSE3B-Maths,1
+Prof. R. Sharma,Wed,10:00,Mathematics III,A-2-101,CSE3A-Maths,1
+Prof. R. Sharma,Wed,15:00,Mathematics III,A-2-101,CSE3A-Maths,1
+Prof. R. Sharma,Thu,10:00,Mathematics III,A-1-103,CSE3A-Maths,1
+Prof. R. Sharma,Fri,10:00,Mathematics III,A-2-101,CSE3B-Maths,1
+Prof. R. Sharma,Fri,16:00,Mathematics III,A-1-103,CSE3A-Maths,1
+Prof. A. Gupta,Mon,09:00,OS Lab,A-4-LAB2,CSE3A-OSLab-B1,2
+Prof. A. Gupta,Mon,11:00,OS Lab,A-4-LAB1,CSE3A-OSLab-B2,2
+Prof. A. Gupta,Mon,14:00,OS Lab,A-4-LAB1,CSE3B-OSLab-B2,2
+Prof. A. Gupta,Mon,16:00,Operating Systems,A-3-101,CSE3A-OS,1
+Prof. A. Gupta,Tue,09:00,OS Lab,A-4-LAB2,CSE3A-OSLab-B1,2
+Prof. A. Gupta,Tue,11:00,OS Lab,A-4-LAB1,CSE3A-OSLab-B2,2
+Prof. A. Gupta,Tue,14:00,OS Lab,A-4-LAB2,CSE3B-OSLab-B2,2
+Prof. A. Gupta,Wed,11:00,Operating Systems,A-2-102,CSE3A-OS,1
+Prof. A. Gupta,Wed,14:00,Operating Systems,A-2-102,CSE3A-OS,1
+Prof. A. Gupta,Thu,16:00,Operating Systems,A-2-102,CSE3B-OS,1
+Prof. A. Gupta,Fri,09:00,Operating Systems,A-2-101,CSE3B-OS,1
+Prof. A. Gupta,Fri,15:00,Operating Systems,A-2-101,CSE3B-OS,1
+Prof. A. Gupta,Sat,09:00,OS Lab,A-4-LAB1,CSE3B-OSLab-B1,2
+Prof. A. Gupta,Sat,11:00,OS Lab,A-4-LAB1,CSE3B-OSLab-B1,2
+Prof. S. Mehta,Mon,11:00,DBMS Lab,A-4-LAB2,CSE3A-DBLab-B1,2
+Prof. S. Mehta,Tue,09:00,DBMS Lab,A-5-LAB4,CSE3A-DBLab-B2,2
+Prof. S. Mehta,Tue,11:00,DBMS Lab,A-4-LAB2,CSE3A-DBLab-B1,2
+Prof. S. Mehta,Tue,14:00,DBMS Lab,A-4-LAB1,CSE3B-DBLab-B1,2
+Prof. S. Mehta,Tue,16:00,Database Management,A-3-101,CSE3B-DBMS,1
+Prof. S. Mehta,Wed,09:00,DBMS Lab,A-4-LAB1,CSE3B-DBLab-B2,2
+Prof. S. Mehta,Wed,12:00,Database Management,A-2-102,CSE3A-DBMS,1
+Prof. S. Mehta,Wed,14:00,Database Management,A-3-101,CSE3B-DBMS,1
+Prof. S. Mehta,Wed,15:00,DBMS Lab,A-4-LAB2,CSE3B-DBLab-B1,2
+Prof. S. Mehta,Thu,11:00,Database Management,A-1-103,CSE3A-DBMS,1
+Prof. S. Mehta,Fri,09:00,Database Management,A-1-103,CSE3A-DBMS,1
+Prof. S. Mehta,Fri,11:00,DBMS Lab,A-4-LAB1,CSE3B-DBLab-B2,2
+Prof. S. Mehta,Sat,14:00,Database Management,A-2-102,CSE3B-DBMS,1
+Prof. S. Mehta,Sat,15:00,DBMS Lab,A-4-LAB1,CSE3A-DBLab-B2,2
+Prof. K. Singh,Mon,12:00,Computer Organisation,A-2-102,CSE3B-COA,1
+Prof. K. Singh,Tue,15:00,Computer Organisation,A-2-102,CSE3A-COA,1
+Prof. K. Singh,Wed,16:00,Computer Organisation,A-2-101,CSE3A-COA,1
+Prof. K. Singh,Fri,10:00,Computer Organisation,A-1-103,CSE3A-COA,1
+Prof. K. Singh,Fri,14:00,Computer Organisation,A-2-101,CSE3B-COA,1
+Prof. K. Singh,Sat,16:00,Computer Organisation,A-2-102,CSE3B-COA,1
+Prof. P. Verma,Mon,10:00,Data Structures,A-2-102,CSE3B-DSA,1
+Prof. P. Verma,Mon,14:00,Data Structures,A-3-101,CSE3A-DSA,1
+Prof. P. Verma,Tue,14:00,Data Structures,A-2-102,CSE3A-DSA,1
+Prof. P. Verma,Wed,11:00,Data Structures,A-3-101,CSE3B-DSA,1
+Prof. P. Verma,Wed,12:00,Data Structures,A-3-101,CSE3B-DSA,1
+Prof. P. Verma,Thu,09:00,Data Structures,A-1-103,CSE3A-DSA,1
+Prof. P. Verma,Thu,12:00,Data Structures,A-2-102,CSE3B-DSA,1
+Prof. P. Verma,Fri,12:00,Data Structures,A-1-103,CSE3A-DSA,1
+Prof. N. Rao,Fri,11:00,Artificial Intelligence,A-1-103,CSE3A-AI-Elective,1
+Prof. N. Rao,Fri,14:00,Artificial Intelligence,A-1-103,CSE3A-AI-Elective,1
+Prof. N. Rao,Sat,11:00,Artificial Intelligence,A-2-101,CSE3A-AI-Elective,1
+Dr. V. Iyer,Wed,09:00,Cyber Security,A-2-102,CSE3A-CySec-Elective,1
+Dr. V. Iyer,Thu,14:00,Cyber Security,A-1-102,CSE3A-CySec-Elective,1
+Dr. V. Iyer,Thu,15:00,Cyber Security,A-2-102,CSE3A-CySec-Elective,1
+Dr. M. Kumar,Thu,14:00,Robotics,A-2-102,CSE3A-Robotics-Elective,1
+Dr. M. Kumar,Thu,15:00,Robotics,A-2-101,CSE3A-Robotics-Elective,1
+Dr. M. Kumar,Fri,15:00,Robotics,A-1-103,CSE3A-Robotics-Elective,1
+Prof. T. Das,Mon,14:00,Signals & Systems,A-2-102,ECE3A-Signals,1
+Prof. T. Das,Mon,15:00,Signals & Systems,A-2-102,ECE3A-Signals,1
+Prof. T. Das,Tue,11:00,Digital Electronics,C-3-HALL,ECE3A-DigiElec,1
+Prof. T. Das,Tue,14:00,Signals & Systems,C-3-HALL,ECE3A-Signals,1
+Prof. T. Das,Wed,12:00,Digital Electronics,A-1-103,ECE3A-DigiElec,1
+Prof. T. Das,Wed,15:00,Digital Electronics,A-1-103,ECE3A-DigiElec,1
+Prof. T. Das,Sat,11:00,Signals & Systems,A-3-101,ECE3A-Signals,1
+Dr. R. Nair,Tue,09:00,Electronics Lab,C-2-LAB2,ECE3A-ELab-B1,2
+Dr. R. Nair,Thu,11:00,Electronics Lab,A-5-LAB3,ECE3A-ELab-B2,2
+Dr. R. Nair,Fri,11:00,Electronics Lab,A-4-LAB2,ECE3A-ELab-B1,2
+Dr. R. Nair,Fri,15:00,Electronics Lab,A-4-LAB1,ECE3A-ELab-B2,2
+Prof. A. Joshi,Mon,15:00,Management Principles,B-1-102,MBA1A-MgmtPrinciples,1
+Prof. A. Joshi,Tue,15:00,Business Analytics,B-1-102,MBA1A-BizAnalytics,1
+Prof. A. Joshi,Wed,15:00,Business Analytics,A-1-101,MBA1A-BizAnalytics,1
+Prof. A. Joshi,Thu,10:00,Business Case Seminar,A-1-101,MBA1A-CaseSeminar,1
+Prof. A. Joshi,Fri,10:00,Management Principles,B-1-101,MBA1A-MgmtPrinciples,1
+Prof. A. Joshi,Sat,10:00,Management Principles,A-1-102,MBA1A-MgmtPrinciples,1
+Prof. A. Joshi,Sat,12:00,Business Analytics,A-1-102,MBA1A-BizAnalytics,1
